@@ -1,0 +1,11 @@
+body{
+    font-family:'DM sans';
+}
+#heading{
+    text-align: center;
+}
+#title{
+    font-size: xx-large;
+    font-weight:900;
+    color: rgb(255, 0, 153);
+}
